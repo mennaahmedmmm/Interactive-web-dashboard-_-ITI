@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Web Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background-color: #fff; color: #000; }
+    h2 { margin-top: 30px; }
+    #task-list li.completed { text-decoration: line-through; color: gray; cursor: pointer; }
+    #task-list li { cursor: pointer; margin-bottom: 5px; }
+    button { margin: 5px 0; }
+    #profile-card p { margin: 4px 0; }
+  </style>
+</head>
+<body>
+  <!-- Task 1: Persistent Task Manager -->
+  <div id="task-manager">
+    <h2>My Tasks</h2>
+    <input type="text" id="task-input" placeholder="Enter a new task..." />
+    <input type="date" id="task-due-date" />
+    <button id="add-task-btn">Add Task</button>
+    <ul id="task-list"></ul>
+  </div>
+
+  <!-- Task 2: Asynchronous User Profile Card -->
+  <div id="profile-section">
+    <h2>User Profile</h2>
+    <button id="get-user-btn">Get Random User</button>
+    <div id="profile-card"></div>
+  </div>
+
+  <!-- Task 3: Timers & Preferences -->
+  <div id="timed-events">
+    <h2>Notifications & Timer</h2>
+    <p>A special welcome message will appear in 3 seconds!</p>
+    <div id="timer-display">10</div>
+    <button id="start-timer-btn">Start Countdown</button>
+    <div>
+      <button id="dark-mode-btn">Dark Mode</button>
+      <button id="light-mode-btn">Light Mode</button>
+    </div>
+  </div>
+
+  <!-- JavaScript Files -->
+  <script src="task-1.js"></script>
+  <script src="task-2.js"></script>
+  <script src="task-3.js"></script>
+</body>
+</html>
